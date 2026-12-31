@@ -14,10 +14,10 @@ const menu = {
         const appetizer = menu.getRandomDishFromCourse('appetizers');
         const main = menu.getRandomDishFromCourse('mains');
         const dessert = menu.getRandomDishFromCourse('desserts');
-        return console.log(`Appetizer: ${appetizer.name} $${appetizer.price}
+        return `Appetizer: ${appetizer.name} $${appetizer.price}
 Main: ${main.name} $${main.price}
 Dessert: ${dessert.name} $${dessert.price}
-Total $${appetizer.price + main.price + dessert.price}`);
+Total $${appetizer.price + main.price + dessert.price}`;
     },
 };
 
