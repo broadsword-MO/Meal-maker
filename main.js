@@ -14,10 +14,11 @@ const menu = {
         const appetizer = menu.getRandomDishFromCourse('appetizers');
         const main = menu.getRandomDishFromCourse('mains');
         const dessert = menu.getRandomDishFromCourse('desserts');
+        const total = (appetizer.price + main.price + dessert.price).toFixed(2);
         return `Appetizer: ${appetizer.name} $${appetizer.price}
 Main: ${main.name} $${main.price}
 Dessert: ${dessert.name} $${dessert.price}
-Total $${appetizer.price + main.price + dessert.price}`;
+Total $${total}`;
     },
 };
 
