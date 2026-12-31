@@ -33,4 +33,5 @@ menu.addDishToCourse('desserts', 'ice cream', 2.5);
 menu.addDishToCourse('desserts', 'pie', 3.5);
 menu.addDishToCourse('desserts', 'cake', 1.5);
 
-menu.generateRandomMeal();
+const meal = menu.generateRandomMeal();
+console.log(meal);
